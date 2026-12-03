@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chandana | Data Analyst & BI Developer</title>
+  <meta name="description" content="Portfolio of Chandana, Data Analyst and BI Developer in Atlanta. Power BI, Oracle Analytics Cloud, data visualization.">
+  <style>
+    :root { --ink:#1d2433; --muted:#5b6475; --accent:#2f6fde; --bg:#f7f8fb; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+           background:var(--bg); color:var(--ink); min-height:100vh;
+           display:flex; align-items:center; justify-content:center; padding:2rem; }
+    main { max-width:560px; width:100%; }
+    .bars { display:flex; align-items:flex-end; gap:6px; height:48px; margin-bottom:2rem; }
+    .bars span { width:12px; background:var(--accent); border-radius:3px 3px 0 0;
+                 animation:grow 1s ease-out both; }
+    .bars span:nth-child(1){height:40%;animation-delay:.05s}
+    .bars span:nth-child(2){height:65%;animation-delay:.15s;opacity:.85}
+    .bars span:nth-child(3){height:50%;animation-delay:.25s;opacity:.7}
+    .bars span:nth-child(4){height:85%;animation-delay:.35s;opacity:.85}
+    .bars span:nth-child(5){height:100%;animation-delay:.45s}
+    @keyframes grow { from { transform:scaleY(0); transform-origin:bottom; } }
+    h1 { font-size:2.4rem; font-weight:700; letter-spacing:-0.02em; }
+    .role { font-size:1.15rem; color:var(--accent); margin:.4rem 0 1.2rem; font-weight:500; }
+    p { color:var(--muted); line-height:1.7; margin-bottom:1rem; }
+    .soon { display:inline-block; font-size:.85rem; background:#e6eefc; color:var(--accent);
+            padding:.3rem .75rem; border-radius:999px; margin-bottom:1.5rem; }
+    .links { display:flex; gap:1rem; flex-wrap:wrap; margin-top:1.5rem; }
+    .links a { color:var(--ink); text-decoration:none; border:1px solid #d5d9e2;
+               padding:.6rem 1.1rem; border-radius:8px; font-size:.95rem; transition:.2s; }
+    .links a:hover { border-color:var(--accent); color:var(--accent); }
+    @media (prefers-reduced-motion: reduce) { .bars span { animation:none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <span class="soon">Full portfolio coming soon</span>
+    <h1>Chandana</h1>
+    <div class="role">Data Analyst &middot; BI Developer</div>
+    <p>I turn messy operational data into dashboards and automated reporting that people actually use. 
+       About 4 years in BI and analytics with Power BI and Oracle Analytics Cloud, most recently in supply chain at Omron Healthcare.</p>
+    <p>Based in Atlanta. Open to Data Analyst, BI Analyst, and Power BI Developer roles.</p>
+    <div class="links">
+      <a href="mailto:bhatthambrahalli.chandana@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/chandana-bhat-thambrahalli/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/YOUR-GITHUB" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </main>
+</body>
+</html>
