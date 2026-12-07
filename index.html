@@ -1,53 +1,460 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chandana | Data Analyst & BI Developer</title>
-  <meta name="description" content="Portfolio of Chandana, Data Analyst and BI Developer in Atlanta. Power BI, Oracle Analytics Cloud, data visualization.">
-  <style>
-    :root { --ink:#1d2433; --muted:#5b6475; --accent:#2f6fde; --bg:#f7f8fb; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    body { font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-           background:var(--bg); color:var(--ink); min-height:100vh;
-           display:flex; align-items:center; justify-content:center; padding:2rem; }
-    main { max-width:560px; width:100%; }
-    .bars { display:flex; align-items:flex-end; gap:6px; height:48px; margin-bottom:2rem; }
-    .bars span { width:12px; background:var(--accent); border-radius:3px 3px 0 0;
-                 animation:grow 1s ease-out both; }
-    .bars span:nth-child(1){height:40%;animation-delay:.05s}
-    .bars span:nth-child(2){height:65%;animation-delay:.15s;opacity:.85}
-    .bars span:nth-child(3){height:50%;animation-delay:.25s;opacity:.7}
-    .bars span:nth-child(4){height:85%;animation-delay:.35s;opacity:.85}
-    .bars span:nth-child(5){height:100%;animation-delay:.45s}
-    @keyframes grow { from { transform:scaleY(0); transform-origin:bottom; } }
-    h1 { font-size:2.4rem; font-weight:700; letter-spacing:-0.02em; }
-    .role { font-size:1.15rem; color:var(--accent); margin:.4rem 0 1.2rem; font-weight:500; }
-    p { color:var(--muted); line-height:1.7; margin-bottom:1rem; }
-    .soon { display:inline-block; font-size:.85rem; background:#e6eefc; color:var(--accent);
-            padding:.3rem .75rem; border-radius:999px; margin-bottom:1.5rem; }
-    .links { display:flex; gap:1rem; flex-wrap:wrap; margin-top:1.5rem; }
-    .links a { color:var(--ink); text-decoration:none; border:1px solid #d5d9e2;
-               padding:.6rem 1.1rem; border-radius:8px; font-size:.95rem; transition:.2s; }
-    .links a:hover { border-color:var(--accent); color:var(--accent); }
-    @media (prefers-reduced-motion: reduce) { .bars span { animation:none; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chandana Bhat Thambrahalli, data analyst and BI developer in Atlanta</title>
+<meta name="description" content="Chandana Bhat Thambrahalli takes BI projects from the first user interview to the user guide. Data analyst and BI developer in Atlanta.">
+<meta property="og:title" content="Chandana Bhat Thambrahalli">
+<meta property="og:description" content="I finish half-baked ideas.">
+<meta name="theme-color" content="#E6EBE9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23E6EBE9'/%3E%3Cpath d='M5 9c5 18 12 14 22 0' fill='none' stroke='%231F5B5E' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Anybody;src:url(fonts/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--ink:#1B2936;--ground:#E6EBE9;--sand:#E3D3B1;--pen:#1F5B5E;--mist:#CFDAD8;--stone:#E9E7E1;--slate:#C9D2DB;--g:clamp(24px,6vw,96px);--sec:clamp(88px,11vw,168px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.55 "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:#fff;overflow-wrap:break-word;overflow-x:clip}
+[hidden]{display:none!important}
+h1,h2,h3,.big{font-family:Anybody,"Arial Black",sans-serif;font-weight:700;font-stretch:78%;line-height:.98;letter-spacing:-.022em;text-wrap:balance}
+h1{font-size:clamp(41px,6.3vw,104px)}
+h2{font-size:clamp(46px,7vw,112px)}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--pen);outline-offset:4px;border-radius:2px}
+button,input,textarea{font:inherit;color:inherit}
+.wrap{padding-inline:var(--g);max-width:1640px;margin-inline:auto;position:relative;z-index:2}
+main{position:relative;display:block}
+#thread{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:hidden}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;z-index:9}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border:2px solid var(--pen);background:var(--pen);color:#fff;font-weight:600;text-decoration:none;border-radius:99px;cursor:pointer}
+.btn:hover{background:#143F42;border-color:#143F42}
+.btn.line{background:transparent;color:var(--pen)}.btn.line:hover{background:var(--pen);color:#fff}
+.btn.solid{background:var(--ink);border-color:var(--ink)}.btn.solid:hover{background:#000}
+section{padding-block:var(--sec);position:relative}
+.sec-head{margin-bottom:clamp(32px,4.5vw,72px)}
+
+.top{background:var(--ground);position:sticky;top:0;z-index:4}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px}
+.brand{font:700 23px/1 Anybody,sans-serif;font-stretch:80%;text-decoration:none;white-space:nowrap}
+.top nav{display:flex;gap:clamp(16px,2.4vw,36px)}
+.top nav a{font-weight:600;text-decoration:none;padding-block:10px}.top nav a:hover{text-decoration:underline}
+.top nav{align-items:center}.top nav{flex:none}.top nav a{white-space:nowrap}.top .brand{flex:0 1 auto}.top nav .btn{min-height:46px;padding-block:6px}.top nav .btn:hover{text-decoration:none}
+
+.hero{background:var(--ground);padding-block:clamp(16px,2.4vw,36px) 28px;position:relative}
+.hero h1 span{display:block}.hero h1 i{font-style:normal;white-space:nowrap}.hero-side p{text-wrap:pretty}
+.hero-side{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:20px clamp(24px,4vw,64px);align-items:center;margin-top:clamp(18px,2vw,32px)}
+.certs{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:24px;font-weight:600}.certs li{display:flex;gap:10px;align-items:center}.certs svg{flex:none}
+#research .panel{position:static;margin:0}#research .art svg{height:auto;min-height:0;flex:none}#research label{font-weight:600;display:block}#research input{width:100%;accent-color:var(--sand);height:44px;cursor:pointer}#research .ends{display:flex;justify-content:space-between;font-size:16px}#research h4{font-size:18px;font-weight:600;margin-bottom:14px;line-height:1.4}#research .say>p+p{margin-top:14px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.draw{margin-top:clamp(24px,2.8vw,44px)}
+.draw-head{display:flex;justify-content:space-between;align-items:end;gap:12px 32px;flex-wrap:wrap;min-height:50px}
+.draw-q{font-weight:600;font-size:clamp(19px,1.6vw,24px);line-height:1.3;max-width:60ch}
+.draw svg{display:block;width:100%;height:clamp(230px,36vh,400px);margin-top:12px;cursor:crosshair;touch-action:pan-y;user-select:none;-webkit-user-select:none;overflow:visible}
+.draw svg text{font:600 15px "Instrument Sans",sans-serif;fill:var(--ink)}
+.draw small{font-size:15px}
+#mine{transition:stroke-dashoffset 1.1s cubic-bezier(.5,0,.2,1)}
+.hint{animation:nudge 1.8s ease-in-out 3}@keyframes nudge{50%{transform:translateX(26px)}}
+
+/* process */
+#process{background:#fff}#process+#work,#process+#research{padding-top:0;scroll-margin-top:48px}
+.proc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,4vw,72px);align-items:stretch}
+.proc ol{list-style:none;padding:0;display:flex;flex-direction:column;justify-content:space-between}
+.proc li button{width:100%;display:flex;align-items:baseline;gap:18px;text-align:left;background:none;border:0;border-top:2px solid var(--mist);cursor:pointer;min-height:58px;padding:12px 4px;font:700 clamp(21px,2vw,32px)/1.1 Anybody,sans-serif;font-stretch:78%}
+.proc li button i{font-style:normal;min-width:1.1em;color:var(--pen)}
+.proc li button:hover{color:var(--pen)}
+.proc li [aria-pressed=true]{background:var(--pen);color:#fff;border-color:var(--pen);border-radius:12px;padding-inline:16px}
+.proc li [aria-pressed=true] i{color:var(--sand)}
+.stage{background:var(--ground);border-radius:28px;padding:clamp(20px,2.6vw,44px);display:flex;flex-direction:column;gap:20px}
+.stage svg{width:100%;flex:1;min-height:0;display:block}
+.stage h3{font-size:clamp(26px,2.4vw,38px);margin-bottom:8px}.stage p{font-size:clamp(18px,1.4vw,21px);min-height:3.1em}
+.stage .row{display:flex;justify-content:space-between;align-items:end;gap:24px}.stage .btn{flex:none}
+
+/* case panels slide over each other */
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(78vh,720px);margin-bottom:28px;background:var(--c);color:var(--t,var(--ink));border-radius:28px;overflow:hidden}
+.panel>div{padding:clamp(24px,3.6vw,64px)}
+.panel .say{display:flex;flex-direction:column;align-items:flex-start}
+.panel h3{font-size:clamp(38px,4.7vw,78px);margin:14px 0 auto;padding-bottom:28px}
+.panel .say>p:not(.co){font-size:clamp(18px,1.35vw,21px);max-width:32em}
+.panel .btn{margin-top:24px}
+.co{font-weight:600}
+.panel .art{display:flex;flex-direction:column;justify-content:center}
+.art>svg{width:100%;height:100%;max-height:560px;min-height:260px;flex:1;display:block;touch-action:pan-y;overflow:visible}
+.art p.note{text-align:right}
+@media(min-width:861px) and (min-height:840px){.panel{position:sticky;top:calc(88px + var(--i)*14px)}}
+.flat .panel{position:static}.dark{--t:#fff}.dark .btn{background:var(--sand);border-color:var(--sand);color:var(--ink)}.dark .btn:hover{background:#fff;border-color:#fff}
+.viz{display:flex;flex-direction:column;gap:18px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:46px;padding:8px 18px;border:2px solid var(--pen);border-radius:99px;background:none;color:var(--pen);font-weight:600;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--pen);color:#fff}
+.dark :focus-visible{outline-color:#fff}
+.rh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}.art .big{font-size:clamp(34px,4.4vw,72px);font-variant-numeric:tabular-nums}.art .btn{margin:0}
+.race{display:grid;gap:clamp(28px,3vw,48px);width:100%}.race b{font-size:20px}.race .track{height:22px;border-radius:99px;background:#33475A;margin:10px 0 16px;overflow:hidden}.race i{display:block;height:100%;width:0;background:var(--sand)}.race .btn:disabled{opacity:.5;cursor:default}
+.art .note{text-align:left!important}
+.days{display:flex;gap:clamp(8px,1.4vw,24px);height:clamp(240px,25vw,370px);border-bottom:2px solid var(--ink)}
+.days div{flex:1;position:relative}.days i{position:absolute;bottom:0;left:0;right:0;background:var(--pen)}.days .miss i{background:#A9792F}
+.days u{position:absolute;left:-5px;right:-5px;height:5px;background:var(--ink);transition:bottom .5s cubic-bezier(.5,0,.2,1)}
+.days b{position:absolute;bottom:10px;left:0;right:0;text-align:center;color:#fff;font:700 clamp(19px,1.9vw,30px)/1 Anybody,sans-serif}
+[data-columns] rect{fill:#8FB5B4;transition:opacity .6s}[data-columns] .k{fill:var(--sand)}[data-columns].few rect:not(.k){opacity:.12}
+[data-columns] svg{width:100%;display:block}
+.stats{display:flex;flex-wrap:wrap;gap:28px 72px}.stats .big{display:block;font-size:clamp(52px,7vw,112px);color:var(--pen)}.stats div{max-width:21em}
+.names{display:flex;font-size:15px;line-height:1.25;text-align:center;gap:clamp(6px,1vw,16px);min-height:38px}.names span{flex:1}
+.note{font-size:15px}
+
+/* the signal */
+#experience{background:#F5F7F6}
+.lede{font-size:clamp(19px,1.6vw,24px);max-width:34em;margin-top:-16px}
+.signal{height:clamp(150px,14vw,220px)}
+.stops{position:relative;height:60px}
+.stops button{position:absolute;translate:-50% 0;background:none;border:0;cursor:pointer;min-width:44px;min-height:56px;padding:6px 2px;font:700 clamp(17px,2vw,32px)/1.1 Anybody,sans-serif;font-stretch:78%}
+.stops button:hover,.stops [aria-pressed=true]{color:var(--pen);text-decoration:underline 4px;text-underline-offset:.25em}
+.slides{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:20px;scrollbar-width:none;border-radius:28px}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 88%;min-width:0;scroll-snap-align:start;background:var(--ink);color:#fff;border-radius:28px;padding:clamp(24px,3.6vw,64px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px clamp(32px,6vw,104px);align-items:center;min-height:clamp(300px,24vw,370px)}
+.slide:last-child{flex-basis:100%}
+.slide:nth-child(even){background:var(--pen)}
+.slide .y{font:700 clamp(96px,17vw,280px)/.85 Anybody,sans-serif;font-stretch:70%;letter-spacing:-.01em;color:var(--sand)}
+.slide h3{font-size:clamp(30px,3.4vw,56px);margin-bottom:16px}.slide p{font-size:clamp(18px,1.5vw,22px);max-width:32em}
+.slide .tag{background:var(--sand);color:var(--ink)}
+.step{display:flex;gap:10px;margin-top:20px}
+.step .btn:disabled{opacity:.35;cursor:default;background:none;color:var(--pen)}
+.lists{margin-top:clamp(48px,6vw,96px);border-bottom:2px solid var(--ink)}
+details{border-top:2px solid var(--ink)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:20px;font:700 clamp(27px,3.1vw,50px)/1.05 Anybody,sans-serif;font-stretch:74%}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:22px;height:22px;background:linear-gradient(var(--pen),var(--pen)) center/22px 5px no-repeat,linear-gradient(var(--pen),var(--pen)) center/5px 22px no-repeat}
+details[open] summary:after{background:linear-gradient(var(--pen),var(--pen)) center/22px 5px no-repeat}
+summary:hover{color:var(--pen)}
+details ul{list-style:none;padding:4px 0 36px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px}
+li b{display:block;font-size:20px;line-height:1.3;margin-bottom:6px}
+
+/* photo prints */
+.prints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1120px;align-items:start;gap:24px;padding-block:20px}
+.prints figure{background:#fff;padding:12px 12px 16px;border:2px solid var(--ink);rotate:var(--r);cursor:grab;touch-action:pan-y;user-select:none;position:relative}
+.prints figure:active{cursor:grabbing}
+.prints figure>div{aspect-ratio:4/5;background:var(--c)}
+.prints figure:nth-child(even){margin-top:48px!important}
+.prints .wide{grid-column:span 2}.prints .wide>div{aspect-ratio:8/5}
+.prints img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.prints figcaption{padding-top:12px;font-weight:600;line-height:1.3;}
+#kind-words{background:var(--stone)}
+.quotes{display:grid;gap:clamp(48px,6vw,96px)}
+.quotes figure{max-width:1100px}.quotes figure:nth-child(even){margin-left:auto!important}
+blockquote{font-size:clamp(32px,4.2vw,68px);margin-bottom:20px}
+
+#about{background:var(--ground)}
+.about{display:grid;gap:clamp(32px,5vw,80px) clamp(32px,6vw,104px)}
+.about.photo{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);align-items:center}
+.ph{aspect-ratio:4/5;background:var(--mist);border-radius:28px;overflow:hidden;display:flex;align-items:end}
+.ph img{width:100%;height:100%;object-fit:cover}
+.about h2{font-size:clamp(40px,4.6vw,72px);margin-bottom:24px}
+.words{font-size:clamp(19px,1.55vw,23px);line-height:1.55;max-width:34em}.words p+p{margin-top:18px}
+.about dl{display:block;margin-top:32px;max-width:48em}.about dl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding-block:12px;border-top:2px solid var(--mist)}.about dt{font-size:inherit;color:var(--pen);font-weight:600}.about dd{font-weight:400}
+
+#contact{background:var(--pen);color:#fff;padding-bottom:56px}
+#contact :focus-visible{outline-color:var(--sand)}
+#contact a:hover{color:var(--sand)}
+.letter{font-size:clamp(27px,3.4vw,54px);line-height:1.55;font-weight:500;max-width:25em}
+.letter input,.letter textarea{background:none;border:0;border-bottom:3px solid var(--sand);border-radius:0;color:#fff;padding:0 6px;line-height:1.3;vertical-align:baseline;max-width:100%}
+.letter input{width:9em}.letter #m{width:12em}
+.letter textarea{display:block;width:100%;min-height:1.4em;resize:none;overflow:hidden;margin-block:6px 10px;field-sizing:content}
+.letter ::placeholder{color:#C3D8D7;opacity:1}
+#contact .btn{background:var(--sand);border-color:var(--sand);color:var(--ink);font-size:20px;min-height:58px;padding-inline:32px;margin-top:28px}
+#contact .btn:hover{background:#fff;border-color:#fff}
+.status{margin-top:14px;min-height:1.6em;font-weight:600}
+.foot{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px 80px;margin-top:clamp(40px,6vw,88px);padding-top:32px;border-top:2px solid #6E9A9B;align-items:end}
+.links{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:4px 32px;font:700 clamp(24px,2.2vw,34px)/1.2 Anybody,sans-serif;font-stretch:74%}
+.links a,.links span{display:inline-block;padding-block:8px}
+.foot label{font-weight:600}
+.news{display:flex;gap:10px;margin-top:8px}.news input{flex:1;min-width:0;background:#fff;color:var(--ink);border:0;border-radius:99px;padding:0 22px;min-height:50px}
+#contact .news .btn{margin:0;font-size:18px;min-height:50px;padding-inline:22px}
+
+.case-hero{background:var(--c);color:var(--t,var(--ink));padding-block:clamp(24px,3vw,48px) clamp(48px,6vw,96px)}
+.case-hero h1{font-size:clamp(50px,8vw,132px);max-width:12ch;margin:16px 0 32px}
+.lead{font-size:clamp(20px,1.8vw,28px);line-height:1.4;max-width:34em}
+.back{font-weight:600;display:inline-block;padding-block:8px}
+dl{display:flex;flex-wrap:wrap;gap:16px 56px;margin-top:36px}dt{font-size:16px}dd{margin:0;font-weight:600}
+.case-body{padding-block:var(--sec);display:grid;gap:clamp(64px,8vw,128px)}
+.cs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:16px 64px}
+.cs h2{font-size:clamp(36px,4vw,64px)}
+.cs p{font-size:clamp(18px,1.5vw,22px);max-width:36em}
+.cs ol{padding:0;list-style:none;counter-reset:s}
+.cs ol li{counter-increment:s;display:flex;align-items:baseline;gap:24px;padding-block:18px;border-top:2px solid var(--ink);font-weight:600;font-size:clamp(20px,1.7vw,26px);line-height:1.3}
+.cs ol li:before{content:counter(s);font:700 40px/1 Anybody,sans-serif;font-stretch:74%;color:var(--pen);min-width:.8em}
+.dec{display:grid;gap:32px}.dec b{display:block;font-size:24px;line-height:1.25;margin-bottom:6px}
+.case-viz{background:var(--c);color:var(--t,var(--ink));border-radius:28px;padding:clamp(24px,4vw,64px)}
+
+.need{color:var(--pen);font-weight:600}#contact .need{color:var(--sand)}
+.tag{display:inline-block;background:var(--pen);color:#fff;font:600 15px/1.2 "Instrument Sans",sans-serif;letter-spacing:0;padding:6px 12px;border-radius:99px;margin-bottom:10px}
+.draftbar{position:fixed;z-index:5;left:50%;translate:-50% 0;bottom:14px;background:#fff;color:var(--ink);border:2px solid var(--pen);border-radius:99px;padding:6px 8px 6px 20px;display:flex;gap:14px;align-items:center;font-size:16px;white-space:nowrap}
+.draftbar button{min-height:44px;border:0;border-radius:99px;background:var(--pen);color:#fff;padding:6px 16px;font-weight:600;cursor:pointer}
+
+@media(max-width:1240px){.brand{white-space:normal;font-size:19px;line-height:1.1;max-width:8.5em}.top nav{gap:16px}.about dl div{grid-template-columns:7em minmax(0,1fr)}}
+@media(max-width:860px){
+ .hero-side,.panel,.slide,.about.photo,.foot,.cs{grid-template-columns:minmax(0,1fr)}
+ details ul{grid-template-columns:1fr}
+ .top nav .opt{display:none}
+ .panel{min-height:0;border-radius:20px}.panel h3{margin-bottom:0;padding-bottom:20px}.art>svg{height:260px}.panel .art{padding-top:0}
+ .prints{grid-template-columns:1fr 1fr;gap:28px}.prints figure{grid-column:span 2;margin-top:0!important}
+ .letter input,.letter #m{width:100%;display:block;margin-block:4px 10px}
+ .proc{grid-template-columns:minmax(0,1fr)}
+ .proc ol{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}.proc li button{justify-content:center;padding:8px 0!important;min-height:48px;border-radius:8px}.proc li button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.proc li button i{min-width:0}
+ .stage .row{flex-direction:column;align-items:flex-start}.stage p{min-height:4.7em}
+ .draw svg{height:250px}
+ .slide{align-content:center;min-height:380px}.letter .dot{display:none}
+}
+@media(max-width:480px){.draftbar{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
-  <main>
-    <div class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-    <span class="soon">Full portfolio coming soon</span>
-    <h1>Chandana</h1>
-    <div class="role">Data Analyst &middot; BI Developer</div>
-    <p>I turn messy operational data into dashboards and automated reporting that people actually use. 
-       About 4 years in BI and analytics with Power BI and Oracle Analytics Cloud, most recently in supply chain at Omron Healthcare.</p>
-    <p>Based in Atlanta. Open to Data Analyst, BI Analyst, and Power BI Developer roles.</p>
-    <div class="links">
-      <a href="mailto:bhatthambrahalli.chandana@gmail.com">Email</a>
-      <a href="https://www.linkedin.com/in/chandana-bhat-thambrahalli/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/YOUR-GITHUB" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  </main>
-  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2caa718674f542eca50cf9435326ef64"}'></script><!-- End Cloudflare Web Analytics -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="#home">Chandana Bhat Thambrahalli</a><nav aria-label="Main" id="nav"></nav></div></header>
+<main id="main" tabindex="-1" style="outline:0"></main>
+<noscript><p style="padding:40px">This site needs JavaScript. You can reach me at bhatthambrahalli.chandana@gmail.com.</p></noscript>
+<script src="content.js"></script>
+<script>
+(() => {
+const S = window.SITE, $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
+const editing = window.DRAFT_PREVIEW || new URLSearchParams(location.search).has("draft"), still = matchMedia("(prefers-reduced-motion:reduce)").matches;
+const at = t => .05 + .9 * (t.year - 2020) / 6; /* true spacing, 2020 to 2026 */
+let draft = !!editing, lineEnd = null, pick = 0;
+const e = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const vis = a => a.filter(x => draft || !x.draft), tag = x => x.draft ? '<span class="tag">To fill in</span>' : "";
+const main = $("#main"), looks = { race: ["var(--ink)", "dark"], targets: ["var(--mist)", "light"], columns: ["var(--pen)", "dark"], merge: ["var(--stone)", "light"], dots: ["var(--slate)", "light"] };
+
+/* ---------- case study art ---------- */
+const week = ["Mon", "Tue", "Wed", "Thu", "Fri"], sold = [82, 74, 91, 68, 88], aims = { Budget: [80, 80, 85, 75, 85], Forecast: [78, 70, 88, 72, 90], "Last year": [70, 72, 76, 74, 79] };
+const art = k => k === "race" ? `<div class="race" data-race>${[["Before", 41], ["After", .4]].map(([n, t]) => `<div><div class="rh"><b>${n}</b><span class="big">${t} s</span></div><div class="track"><i></i></div><button class="btn" type="button" data-t="${t}" aria-label="Load the ${n.toLowerCase()} version, ${t} seconds">Load it</button></div>`).join("")}<p class="note" role="status">Both run in real time. Start with “Before” if you have 41 seconds to spare.</p></div>`
+  : k === "targets" ? `<div class="viz" data-targets><div class="seg" role="group" aria-label="Compare sales with">${Object.keys(aims).map(x => `<button type="button">${x}</button>`).join("")}</div><div class="days" aria-hidden="true">${week.map(() => "<div><i></i><u></u><b></b></div>").join("")}</div><div class="names">${week.map(d => `<span>${d}</span>`).join("")}</div><p class="note" role="status"></p></div>`
+  : k === "columns" ? `<div class="viz" data-columns><svg viewBox="0 0 600 340" aria-hidden="true">${Array.from({ length: 800 }, (_, i) => `<rect x="${2 + i % 40 * 15}" y="${2 + Math.floor(i / 40) * 17}" width="11" height="13" rx="2"${i % 32 === 13 ? ' class="k"' : ""}/>`).join("")}</svg><div class="rh"><span class="big" role="status">800+ columns</span><button class="btn" type="button">Keep what matters</button></div></div>`
+  : `<svg data-art="${k}" viewBox="0 0 600 460" aria-hidden="true"></svg>${k === "dots" ? '<p class="note">Each dot is a Power BI workspace. There were more than 100.</p>' : ""}`;
+function wireArt(root) {
+  $$("[data-race]", root).forEach(v => $$("button", v).forEach(b => b.onclick = () => {
+    const row = b.parentNode, bar = $("i", row), num = $(".big", row), T = +b.dataset.t, t0 = performance.now(), note = $(".note", v); b.disabled = true; if (T > 1) note.textContent = "Loading. This is what people used to sit through.";
+    const go = now => { if (!v.isConnected) return; const t = Math.min(T, (now - t0) / 1000); bar.style.width = t / T * 100 + "%"; num.textContent = t.toFixed(1) + " s"; if (t < T) return requestAnimationFrame(go); b.disabled = false; b.textContent = "Again"; note.textContent = T > 1 ? "You waited. Thank you. Now try “After.”" : "That’s it. That’s the whole wait."; };
+    requestAnimationFrame(go);
+  }));
+  $$("[data-targets]", root).forEach(v => { const b = $$("button", v), set = k => { const g = aims[b[k].textContent]; b.forEach((x, i) => x.setAttribute("aria-pressed", i === k)); let up = 0;
+    $$(".days>div", v).forEach((d, i) => { const gap = sold[i] - g[i]; up += gap >= 0; d.className = gap < 0 ? "miss" : ""; $("i", d).style.height = sold[i] + "%"; $("u", d).style.bottom = g[i] + "%"; $("b", d).textContent = (gap < 0 ? "−" : "+") + Math.abs(gap); });
+    $(".note", v).textContent = `Ahead of ${b[k].textContent.toLowerCase()} on ${up} of 5 days. Made-up numbers.`; }; b.forEach((x, i) => x.onclick = () => set(i)); set(0); });
+  $$("[data-columns]", root).forEach(v => { const b = $("button", v); b.onclick = () => { const on = v.classList.toggle("few"); $(".big", v).textContent = on ? "25 key fields" : "800+ columns"; b.textContent = on ? "Bring them back" : "Keep what matters"; }; });
+  $$("[data-art]", root).forEach(s => {
+    const k = s.dataset.art, paint = (mx, my) => {
+      let o = "";
+      if (k === "dots") for (let y = 0; y < 10; y++) for (let x = 0; x < 10; x++) { const X = 34 + x * 59, Y = 26 + y * 45, d = Math.hypot(X - mx, Y - my); o += `<circle cx="${X}" cy="${Y}" r="${(6 + 15 * Math.exp(-((d / 105) ** 2))).toFixed(1)}" fill="${d < 80 ? "#1F5B5E" : "#1B2936"}"/>`; }
+      if (k === "merge") { const m = Math.max(220, Math.min(470, mx)); for (let j = 0; j < 14; j++) { const y = 22 + j * 32; o += `<path d="M0 ${y}C${m * .5} ${y} ${m * .55} 230 ${m} 230" fill="none" stroke="#1B2936" stroke-width="4"/>`; } o += `<path d="M${m} 230H600" stroke="#1F5B5E" stroke-width="26"/><circle cx="${m}" cy="230" r="24" fill="#1F5B5E"/>`; }
+      s.innerHTML = o;
+    };
+    const rest = () => paint(380, 150); rest();
+    s.onpointermove = ev => { const p = new DOMPoint(ev.clientX, ev.clientY).matrixTransform(s.getScreenCTM().inverse()); paint(p.x, p.y); }; s.onpointerleave = rest;
+  });
+}
+
+/* ---------- home ---------- */
+function home() {
+  const H = S.hero, cs = vis(S.cases), tl = vis(S.timeline), ev = vis(S.events), qu = vis(S.testimonials), A = S.about, ph = A.photo || draft;
+  const xp = S.experience.map(g => ({ ...g, items: vis(g.items) })).filter(g => g.items.length);
+  pick = 0;
+  return `<svg id="thread" aria-hidden="true"></svg>
+<div class="hero" id="home"><div class="wrap"><h1>${H.line.split(/(?<=\.)\s+/).map(x => `<span>${e(x).replace(/\S+-\S+/g, w => `<i>${w}</i>`)}</span>`).join(" ")}</h1>
+  <div class="hero-side"><p>${e(H.sub)}</p><p><b>${e(H.open)}</b></p><div class="acts"><a class="btn" href="#contact" data-hire>Hire me</a><a class="btn line" href="#process">How I work</a>${S.resumeFile ? `<a class="btn line" href="${e(S.resumeFile)}" download>Résumé</a>` : draft ? `<span class="btn line">Résumé</span>` : ""}</div></div>
+  ${H.certs ? `<ul class="certs" aria-label="Certifications">${H.certs.map(c => `<li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#1F5B5E"/><path d="M6 11l4 4 7-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>${e(c)}</li>`).join("")}</ul>` : ""}
+  <div class="draw"><div class="draw-head"><p class="draw-q" aria-live="polite"></p><button class="btn line" type="button"></button></div>
+    <svg role="img" aria-label="A joke chart. Draw how often a team opens a new dashboard in the three months after launch."></svg><small>Not real data. Just a joke with axes.</small></div>
+</div></div>
+<section id="process"><div class="wrap"><h2 class="sec-head">Everything around the chart</h2><div class="proc">
+  <ol>${S.process.map((p, i) => `<li><button type="button"><i>${i + 1}</i><span>${e(p[0])}</span></button></li>`).join("")}</ol>
+  <div class="stage"><svg viewBox="0 0 640 400" aria-hidden="true"></svg><div class="row"><div aria-live="polite"><h3></h3><p></p></div><button class="btn" type="button">Next step</button></div></div></div></div></section>
+${cs.length ? `<section id="work"><div class="wrap"><h2 class="sec-head">Puzzles I’ve worked on</h2>
+  ${cs.map((c, i) => `<article class="panel ${looks[c.cover][1]}" style="--c:${looks[c.cover][0]};--i:${i}"><div class="say">${tag(c)}<p class="co">${e(c.company)}<br><span style="font-weight:400">${e(c.client || "")}</span></p><h3>${e(c.title)}</h3><p>${e(c.summary)}</p><a class="btn solid" href="#work-${c.id}">Read the case study</a></div><div class="art">${art(c.cover)}</div></article>`).join("")}
+</div></section>` : ""}
+${S.research ? research(S.research) : ""}
+<section id="experience"><div class="wrap"><h2 class="sec-head">From noise to signal</h2><p class="lede">My career timeline, drawn as a signal. Slide through it and it gets clearer.</p>
+  <div class="signal"></div><div class="stops" role="group" aria-label="Jump to a year">${tl.map(t => `<button style="left:${at(t) * 100}%" aria-label="${e(t.year + ", " + t.what)}">${e(t.year)}</button>`).join("")}</div>
+  <div class="slides" tabindex="0" role="region" aria-label="Career timeline">${tl.map(t => `<article class="slide"><div class="y">${e(t.year)}</div><div>${tag(t)}<h3>${e(t.what)}</h3><p>${e(t.text)}</p></div></article>`).join("")}</div>
+  <div class="step"><button class="btn line" type="button">Previous</button><button class="btn" type="button">Next</button></div>
+  <div class="lists">${xp.map((g, i) => `<details${i ? "" : " open"}><summary>${e(g.title)}</summary><ul>${g.items.map(x => `<li>${tag(x)}<b>${e(x.name)}</b><p>${e(x.text)}</p></li>`).join("")}</ul></details>`).join("")}</div>
+</div></section>
+${ev.length ? `<section id="events"><div class="wrap"><h2 class="sec-head">Out of the spreadsheet</h2><div class="prints">${ev.map((x, i) => `<figure${x.wide ? ' class="wide"' : ""} style="margin:0;--r:${[-3, 2, -1.5, 3][i % 4]}deg"><div style="--c:var(--${["mist", "sand", "slate", "stone"][i % 4]})">${x.photo ? `<img src="${e(x.photo)}" alt="${e(x.alt)}" loading="lazy">` : ""}</div><figcaption>${e(x.caption)}</figcaption></figure>`).join("")}</div></div></section>` : ""}
+${qu.length ? `<section id="kind-words"><div class="wrap quotes">${qu.map(q => `<figure style="margin:0">${tag(q)}<blockquote class="big">${e(q.quote)}</blockquote><figcaption><b>${e(q.who)}</b>, ${e(q.role)}</figcaption></figure>`).join("")}</div></section>` : ""}
+<section id="about"><div class="wrap about${ph ? " photo" : ""}">${ph ? `<div class="ph">${A.photo ? `<img src="${e(A.photo)}" alt="${e(S.name)}">` : `<p class="need" style="padding:24px">Your photo</p>`}</div>` : ""}<div><h2>${e(A.heading)}</h2><div class="words">${A.paragraphs.map(p => `<p>${e(p)}</p>`).join("")}</div><dl>${A.facts.map(f => `<div><dt>${e(f[0])}</dt><dd>${e(f[1])}</dd></div>`).join("")}</dl></div></div></section>
+${contact()}`;
+}
+const research = R => `<section id="research"><div class="wrap"><h2 class="sec-head">Research</h2><article class="panel dark" style="--c:var(--ink)"><div class="say"><p class="co">${e(R.lab)}</p><h3>${e(R.title)}</h3><h4>${e(R.paper)}</h4>${R.text.map(p => `<p>${e(p)}</p>`).join("")}</div>
+  <div class="art"><svg viewBox="0 0 600 320" aria-hidden="true"></svg><label for="gait">Change the walk</label><input id="gait" type="range" min="0" max="100" value="35"><div class="ends"><span>Steady</span><span>Unsteady</span></div><p class="note" style="margin-top:14px">An illustration of a walking signal. Not study data.</p></div></article></div></section>`;
+function wireGait() {
+  const g = $("#gait"); if (!g) return; const svg = $("#research .art svg");
+  const paint = () => { const k = g.value / 100, n = 8; let d = "", x0 = 10; const w = Array.from({ length: n }, (_, i) => 1 + k * .55 * Math.sin(i * 2.4 + 1)), sum = w.reduce((a, b) => a + b);
+    w.forEach((q, i) => { const W = q / sum * 580, A = 95 * (1 + k * .6 * Math.sin(i * 3.7 + .6)); for (let t = 0; t <= 1; t += .04) { const y = 170 - A * (Math.exp(-(((t - .3) / .09) ** 2)) * 1.2 - Math.exp(-(((t - .52) / .1) ** 2)) * .8 + Math.exp(-(((t - .76) / .08) ** 2)) * .4) - k * 9 * Math.sin(t * 40 + i * 5) * Math.sin(t * Math.PI); d += `${d ? "L" : "M"}${(x0 + t * W).toFixed(1)} ${y.toFixed(1)}`; } x0 += W; });
+    svg.innerHTML = `<path d="M10 170H590" stroke="#4A5D6E" stroke-width="2"/><path d="${d}" fill="none" stroke="#E3D3B1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>`; };
+  g.oninput = paint; paint();
+}
+function contact() {
+  const L = [["LinkedIn", S.linkedin], ["GitHub", S.github], ["Medium", S.medium], ["Substack", S.substack]];
+  return `<section id="contact"><div class="wrap"><h2 class="sec-head">Got a messy spreadsheet?</h2>
+   <form id="msg"><div class="letter">Hi Chandana, I’m <input id="n" name="name" aria-label="Your name" placeholder="your name" required autocomplete="name"><span class="dot">.</span> I’d like to talk about <textarea name="message" rows="1" aria-label="Your message" placeholder="a role, a project, a chart that bothers me" required></textarea> Write back to <input id="m" name="email" type="email" aria-label="Your email" placeholder="you@example.com" required autocomplete="email"><span class="dot">.</span></div><button class="btn">Send message</button><p class="status" role="status"></p></form>
+   <div class="foot"><div><ul class="links">${L.filter(l => l[1]).map(l => `<li>${l[1] ? `<a href="${e(l[1])}" target="_blank" rel="noopener">${l[0]}</a>` : `<span class="need">${l[0]} link</span>`}</li>`).join("")}</ul><p style="margin-top:10px"><a href="mailto:${e(S.email)}">${e(S.email)}</a></p></div>
+   ${S.substack ? `<form id="news" action="${e(S.substack.replace(/\/$/, ""))}/subscribe" target="_blank"><label for="nl">Get my newsletter</label>${S.substack ? "" : ' <span class="need">(needs your Substack link)</span>'}<div class="news"><input id="nl" name="email" type="email" required autocomplete="email" placeholder="you@example.com"><button class="btn">Subscribe</button></div></form>` : ""}</div></div></section>`;
+}
+function wireForms() {
+  const f = $("#msg"), st = $(".status", f), n = $("#news"), t = $("textarea", f);
+  t.oninput = () => { t.style.height = "auto"; t.style.height = t.scrollHeight + "px"; };
+  f.onsubmit = async ev => {
+    ev.preventDefault(); const d = new FormData(f);
+    if (!S.formEndpoint) { location.href = `mailto:${S.email}?subject=${encodeURIComponent("Hello from " + d.get("name"))}&body=${encodeURIComponent(d.get("message") + "\n\n" + d.get("name") + "\n" + d.get("email"))}`; st.textContent = "Your email app should open with the message ready to send. If it doesn’t, write to " + S.email; return; }
+    st.textContent = "Sending";
+    try { const r = await fetch(S.formEndpoint, { method: "POST", body: d, headers: { Accept: "application/json" } }); if (!r.ok) throw 0; f.reset(); st.textContent = "Message sent. I’ll write back soon."; }
+    catch { st.textContent = "The message didn’t send. Email me at " + S.email; }
+  };
+  if (n && !S.substack) n.onsubmit = ev => ev.preventDefault();
+}
+/* the same dashboard at each step of the job */
+function wireProcess() {
+  const I = "#1B2936", P = "#1F5B5E", A = "#C9AE74", M = "#B7C6C4", b = $$(".proc li button"), st = $(".stage"), nx = $(".stage .btn"); let on = 0;
+  const box = (x, y, w, h, f, o = "") => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${f}" ${o}/>`, ln = (x, y, w, c = M) => box(x, y, w, 10, c, 'rx="5"');
+  const tick = (x, y, c = P) => `<circle cx="${x}" cy="${y}" r="20" fill="${c}"/><path d="M${x - 9} ${y}l7 7 12-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const num = (x, y, n) => `<circle cx="${x}" cy="${y}" r="20" fill="${I}"/><text x="${x}" y="${y + 8}" text-anchor="middle" fill="#fff" style="font:700 23px Anybody">${n}</text>`;
+  const say = (x, y, w, h, f, right) => box(x, y, w, h, f, 'rx="18"') + `<path d="M${right ? x + w - 60 : x + 36} ${y + h - 2}v34l${right ? -34 : 34} -34z" fill="${f}"/>`;
+  const frame = (f, o = "") => box(60, 30, 520, 340, f, o), bars = [60, 95, 78, 130, 112, 150], real = frame("#fff") + box(84, 54, 148, 70, "#E6EBE9") + box(246, 54, 148, 70, "#E6EBE9") + box(408, 54, 148, 70, P)
+    + [84, 246, 408].map((x, i) => ln(x + 16, 72, 60, i === 2 ? "#8FB3B3" : M) + box(x + 16, 92, 90, 18, i === 2 ? "#fff" : I)).join("")
+    + bars.map((h, i) => box(92 + i * 44, 346 - h, 32, h, i === 5 ? P : M, 'rx="3"')).join("") + `<path d="M384 320l36-40 34 18 38-62 60-44" fill="none" stroke="${A}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const dash = `stroke="${I}" stroke-width="3" stroke-dasharray="9 8"`;
+  const art = [
+    () => box(170, 24, 300, 352, "#fff") + ln(200, 56, 150, I) + [0, 1, 2, 3].map(i => `<rect x="200" y="${104 + i * 62}" width="34" height="34" rx="6" fill="${i < 2 ? P : "none"}" stroke="${P}" stroke-width="4"/>` + ln(252, 108 + i * 62, 180 - i * 18) + ln(252, 126 + i * 62, 120)).join(""),
+    () => say(60, 40, 340, 120, "#fff") + ln(88, 72, 270) + ln(88, 98, 220) + ln(88, 124, 130) + say(260, 212, 320, 112, P, 1) + ln(290, 242, 250, "#8FB3B3") + ln(290, 268, 170, "#8FB3B3"),
+    () => frame("none", dash) + [84, 246, 408].map(x => box(x, 54, 148, 70, "none", dash)).join("") + box(84, 144, 270, 204, "none", dash) + box(374, 144, 182, 204, "none", dash) + `<path d="M110 320l60-70 60 40 90-110M400 310l130-130M400 180l130 130" fill="none" stroke="${M}" stroke-width="4"/>`,
+    () => [70, 200, 330].map((y, i) => `<path d="M170 ${y}C270 ${y} 250 200 350 200" fill="none" stroke="${[A, P, I][i]}" stroke-width="7"/><path d="M70 ${y - 32}v58c0 22 100 22 100 0v-58" fill="${[A, P, I][i]}"/><ellipse cx="120" cy="${y - 32}" rx="50" ry="16" fill="#fff" stroke="${[A, P, I][i]}" stroke-width="5"/>`).join("") + box(350, 70, 230, 260, "#fff") + box(350, 70, 230, 46, I) + [0, 1, 2, 3].map(i => [0, 1, 2].map(j => ln(370 + j * 70, 140 + i * 46, 50, [A, P, M][j])).join("")).join(""),
+    () => real,
+    () => real + tick(232, 54) + tick(394, 54) + tick(354, 190) + `<circle cx="556" cy="192" r="20" fill="${A}"/><path d="M556 181v12M556 201v1" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`,
+    () => box(40, 6, 560, 388, I, 'rx="16"') + `<circle cx="64" cy="19" r="5" fill="${A}"/>` + real + [[300, 250], [470, 100], [180, 190]].map(([x, y], i) => `<path d="M${x} ${y}v40l10-9 8 17 9-4-8-17h13z" fill="${[A, I, P][i]}" stroke="#fff" stroke-width="3"/>`).join(""),
+    () => `<g transform="translate(-40 34) scale(.82)">${real}${num(84, 54, 1)}${num(92, 200, 2)}${num(384, 200, 3)}</g>` + box(466, 60, 160, 290, "#fff", `stroke="${I}" stroke-width="4"`) + ln(486, 86, 100, I) + [1, 2, 3].map((n, i) => `<g transform="translate(${500} ${144 + i * 72}) scale(.8)">${num(0, 0, n)}</g>` + ln(528, 132 + i * 72, 78) + ln(528, 150 + i * 72, 54)).join("")
+  ];
+  const set = i => { on = i; b.forEach((x, j) => x.setAttribute("aria-pressed", i === j)); $("svg", st).innerHTML = art[i](); $("h3", st).textContent = S.process[i][0]; $("p", st).textContent = S.process[i][1]; nx.textContent = i === 7 ? "Start again" : "Next step"; };
+  b.forEach((x, i) => x.onclick = () => set(i)); nx.onclick = () => set((on + 1) % 8); set(0);
+}
+function wireStops() {
+  const b = $$(".stops button"), box = $(".slides"), sl = $$(".slide", box), [prev, next] = $$(".step button"); if (!sl.length) return;
+  const mark = i => { pick = i; b.forEach((x, j) => x.setAttribute("aria-pressed", i === j)); prev.disabled = !i; next.disabled = i === sl.length - 1; dots(); };
+  const go = i => box.scrollTo({ left: sl[i].offsetLeft - sl[0].offsetLeft, behavior: still ? "instant" : "smooth" });
+  box.onscroll = () => { const x = box.scrollLeft, i = sl.reduce((m, q, j) => Math.abs(q.offsetLeft - sl[0].offsetLeft - x) < Math.abs(sl[m].offsetLeft - sl[0].offsetLeft - x) ? j : m, 0); if (i !== pick) mark(i); };
+  b.forEach((x, i) => x.onclick = () => go(i)); prev.onclick = () => go(Math.max(0, pick - 1)); next.onclick = () => go(Math.min(sl.length - 1, pick + 1));
+  box.onkeydown = ev => { const d = { ArrowRight: 1, ArrowLeft: -1 }[ev.key]; if (d) { ev.preventDefault(); go(Math.max(0, Math.min(sl.length - 1, pick + d))); } };
+  mark(0);
+}
+function wirePrints() {
+  let z = 1; $$(".prints figure").forEach(f => { let x = 0, y = 0, s = null;
+    f.onpointerdown = ev => { s = [ev.clientX - x, ev.clientY - y]; f.style.zIndex = ++z; f.setPointerCapture(ev.pointerId); };
+    f.onpointermove = ev => { if (s) { x = ev.clientX - s[0]; y = ev.clientY - s[1]; f.style.translate = `${x}px ${y}px`; } };
+    f.onpointerup = f.onpointercancel = () => s = null; });
+}
+
+/* ---------- the line that runs down the page ---------- */
+let lut = [], len = 0, shown = 0, raf = 0, stopsAt = [];
+function thread() {
+  const svg = $("#thread"); if (!svg) return;
+  const M = main.getBoundingClientRect(), box = q => { const r = $(q).getBoundingClientRect(); return { l: r.left - M.left, r: r.right - M.left, t: r.top - M.top, b: r.bottom - M.top, h: r.height }; };
+  const head = box("#process .sec-head"), W = M.width, g = parseFloat(getComputedStyle($("#process .wrap")).paddingLeft), L = head.l - g / 2, R = head.r + g / 2, w = box("#process"), s = box(".signal"), a = box("#about"), c = box("#contact"), tl = vis(S.timeline);
+  const pad = head.t - w.t, thick = W < 861 ? 5 : 8, rad = Math.min(g / 2, 40), y1 = w.t + pad * .5, mid = s.t + s.h / 2;
+  const wave = t => mid + s.h * .46 * (1 - t) ** 1.7 * (Math.sin(t * 64) * .55 + Math.sin(t * 151 + 1) * .3 + Math.sin(t * 37 + 2) * .25);
+  const P = []; if (lineEnd) { const d = box(".draw svg"); P.push([d.r - 6, d.t + lineEnd()], [R, d.t + lineEnd()]); P.push([R, y1]); } else P.push([W + 20, y1]);
+  P.push([L, y1], [L, wave(0)]);
+  const round = pts => { let d = `M${pts[0]}`; for (let i = 1; i < pts.length - 1; i++) { const [p, q, r] = [pts[i - 1], pts[i], pts[i + 1]], cut = (u, v) => { const D = Math.hypot(u[0] - v[0], u[1] - v[1]) || 1, k = Math.min(rad, D / 2) / D; return [v[0] + (u[0] - v[0]) * k, v[1] + (u[1] - v[1]) * k]; }; d += `L${cut(p, q)}Q${q} ${cut(r, q)}`; } return d + `L${pts[pts.length - 1]}`; };
+  let d = round([...P, [head.l, wave(0)]]); for (let i = 1; i <= 400; i++) d += `L${(head.l + (head.r - head.l) * i / 400).toFixed(1)} ${wave(i / 400).toFixed(1)}`;
+  const y3 = a.b - pad * .5; d += round([[head.r, mid], [R, mid], [R, y3], [W / 2, y3], [W / 2, c.t + 4]]).replace("M", "L");
+  svg.setAttribute("viewBox", `0 0 ${W} ${M.height}`); svg.innerHTML = `<path d="${d}" fill="none" stroke="#1F5B5E" stroke-width="${thick}" stroke-linejoin="round"/><g></g>`;
+  stopsAt = tl.map(x => { const t = at(x); return [head.l + (head.r - head.l) * t, wave(t)]; }); dots();
+  const p = $("path", svg); len = p.getTotalLength(); lut = []; let top = 0; for (let i = 0; i <= 500; i++) { top = Math.max(top, p.getPointAtLength(len * i / 500).y); lut.push(top); }
+  p.style.strokeDasharray = `${len} ${len}`; tick();
+}
+function dots() { const G = $("#thread g"); if (G) G.innerHTML = stopsAt.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${i === pick ? 19 : 11}" fill="${i === pick ? "#E3D3B1" : "#fff"}" stroke="#1F5B5E" stroke-width="6"/>`).join(""); }
+function tick() {
+  cancelAnimationFrame(raf); const p = $("#thread path"); if (!p) return;
+  const y = scrollY + innerHeight * .72 - main.offsetTop; let i = lut.findIndex(v => v > y); if (i < 0 || scrollY + innerHeight > document.documentElement.scrollHeight - 80) i = 500;
+  const goal = still ? len : len * i / 500; shown += (goal - shown) * (still ? 1 : .09); if (Math.abs(goal - shown) < 1) shown = goal;
+  p.style.strokeDashoffset = len - shown; if (shown !== goal) raf = requestAnimationFrame(tick);
+}
+addEventListener("scroll", tick, { passive: true });
+let last = ""; new ResizeObserver(() => { const k = main.offsetWidth + "x" + main.offsetHeight; if (k !== last) { last = k; thread(); } }).observe(main);
+
+/* ---------- case study ---------- */
+function study(c) {
+  const list = vis(S.cases), next = list[(list.indexOf(c) + 1) % list.length], [bg, cls] = looks[c.cover];
+  return `<article><div class="case-hero ${cls}" style="--c:${bg}"><div class="wrap"><a class="back" href="#work">Back to all work</a><h1>${e(c.title)}</h1><p class="lead">${e(c.summary)}</p><dl><div><dt>Company</dt><dd>${e(c.company)}</dd></div>${c.facts.map(f => `<div><dt>${e(f[0])}</dt><dd>${e(f[1])}</dd></div>`).join("")}</dl></div></div>
+  <div class="wrap case-body">
+   ${c.sections.map((s, i) => `<div class="cs"><h2>${e(s.h)}</h2>${s.steps ? `<ol>${s.steps.map(x => `<li>${e(x)}</li>`).join("")}</ol>` : `<p>${e(s.p)}</p>`}</div>${!i ? `<div class="case-viz art ${cls}" style="--c:${bg}">${art(c.cover)}</div>` : ""}`).join("")}
+   ${c.stats ? `<div class="stats">${c.stats.map(x => `<div><span class="big">${e(x[0])}</span><p>${e(x[1])}</p></div>`).join("")}</div>` : ""}
+   ${next && next !== c ? `<p><a class="btn" href="#work-${next.id}">Next: ${e(next.title)}</a></p>` : ""}
+  </div></article>${contact()}`;
+}
+
+/* ---------- draw-it chart ---------- */
+function wireDraw() {
+  const box = $(".draw"); if (!box) return;
+  const svg = $("svg", box), q = $(".draw-q", box), btn = $("button", box), N = 25;
+  const ideal = i => .8 - .34 * (i / 5) * Math.exp(1 - i / 5) + .13 * (i / 24) ** 1.5;
+  let W, Hh, pts, last, done, down;
+  const X = i => 6 + i * (W - 12) / (N - 1), Y = v => 26 + (1 - v) * (Hh - 64);
+  const path = a => { const p = a.map((v, i) => v == null ? null : [X(i), Y(v)]).filter(Boolean), f = n => n.toFixed(1); let d = `M${f(p[0][0])} ${f(p[0][1])}`;
+    for (let i = 1; i < p.length - 1; i++) d += `Q${f(p[i][0])} ${f(p[i][1])} ${f((p[i][0] + p[i + 1][0]) / 2)} ${f((p[i][1] + p[i + 1][1]) / 2)}`;
+    const z = p[p.length - 1]; return d + `L${f(z[0])} ${f(z[1])}`; };
+  const smooth = a => a.map((v, i) => i && i < a.length - 1 && a[i + 1] != null ? (a[i - 1] + v * 2 + a[i + 1]) / 4 : v);
+  function paint(anim) {
+    W = svg.clientWidth; Hh = svg.clientHeight; svg.setAttribute("viewBox", `0 0 ${W} ${Hh}`);
+    const base = Hh - 38, mine = path(Array.from({ length: N }, (_, i) => ideal(i))), me = smooth(pts), end = done ? me[N - 1] : 0;
+    const ly = Y(ideal(N - 1)) - 14; let uy = Y(end) - 14; if (Math.abs(uy - ly) < 24) uy = Math.min(base - 8, ly + 50);
+    svg.innerHTML = `<rect width="${W}" height="${Hh}" fill="transparent"/><path d="M0 ${base}H${W}" stroke="#1B2936" stroke-width="2"/>
+     <text x="0" y="${Hh - 12}">Launch day</text><text x="${W}" y="${Hh - 12}" text-anchor="end">Three months later</text><text x="0" y="14">Times opened</text>
+     ${done ? `<path id="mine" d="${mine}" fill="none" stroke="#1B2936" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="${anim ? 1 : 0}"/><text x="${W}" y="${ly}" text-anchor="end">What I design for</text>` : ""}
+     <path d="${path(me)}" fill="none" stroke="#1F5B5E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+     ${done ? `<text x="${W}" y="${uy}" text-anchor="end" style="fill:#1F5B5E">${skipped ? "The usual story" : "Your line"}</text>` : `<g class="${last < 3 ? "hint" : ""}"><circle cx="${X(last)}" cy="${Y(me[last])}" r="15" fill="#1F5B5E"/>${last < 3 ? `<text x="${X(last) + 26}" y="${Y(me[last]) + 5}" style="fill:#1F5B5E">Drag from here</text>` : ""}</g>`}`;
+    if (done && anim) requestAnimationFrame(() => requestAnimationFrame(() => { const m = $("#mine", svg); if (m) m.style.strokeDashoffset = 0; }));
+  }
+  let skipped = false;
+  const tell = () => { lineEnd = done ? () => Y(smooth(pts)[N - 1]) : null; thread(); };
+  function reset() { pts = Array(N).fill(null); pts[0] = .8; pts[1] = .79; last = 1; done = down = skipped = false; q.textContent = "Your team just got a new dashboard. Draw how often they’ll open it."; btn.textContent = "Just show me"; paint(); tell(); }
+  function finish() {
+    for (let i = last + 1; i < N; i++) pts[i] = pts[last]; last = N - 1; done = true; down = false;
+    const end = pts[N - 1]; q.textContent = skipped ? "Big launch, quiet funeral. I design for the other line." : end < .35 ? "Yep. That slide is the problem I work on." : end < .7 ? "Optimistic. I like you already." : "Rare. Please introduce me to this team.";
+    btn.textContent = "Start over"; paint(true); tell();
+  }
+  function move(ev) {
+    const r = svg.getBoundingClientRect(), i = Math.max(1, Math.min(N - 1, Math.round((ev.clientX - r.left - 6) / (W - 12) * (N - 1)))), v = Math.max(0, Math.min(1, 1 - (ev.clientY - r.top - 26) / (Hh - 64)));
+    if (i > last) { const a = pts[last]; for (let k = last + 1; k <= i; k++) pts[k] = a + (v - a) * (k - last) / (i - last); last = i; } else pts[i] = v;
+    if (last === N - 1) finish(); else paint();
+  }
+  svg.onpointerdown = ev => { if (done) return; down = true; try { svg.setPointerCapture(ev.pointerId); } catch {} };
+  svg.onpointermove = ev => { if (down && !done) move(ev); };
+  svg.onpointerup = svg.onpointercancel = () => { if (down && !done && last > N * .6) finish(); down = false; };
+  btn.onclick = () => { if (done) return reset(); skipped = true; for (let i = 0; i < N; i++) pts[i] = .04 + .76 * Math.exp(-i / 3.2); last = N - 1; finish(); };
+  reset(); new ResizeObserver(() => paint()).observe(svg);
+}
+
+/* ---------- routing ---------- */
+let view = null;
+function render(force) {
+  const h = decodeURIComponent(location.hash.slice(1)), c = h.startsWith("work-") && vis(S.cases).find(x => x.id === h.slice(5)), key = c ? c.id : "home";
+  if (view !== key || force) {
+    const moved = view !== null && view !== key; view = key; main.innerHTML = c ? study(c) : home(); lineEnd = null; shown = 0; wireArt(main); wireForms(); if (!c) { wireProcess(); wireGait(); wireStops(); wirePrints(); wireDraw(); thread(); }
+    document.title = c ? `${c.title}, Chandana Bhat Thambrahalli` : "Chandana Bhat Thambrahalli, data analyst and BI developer in Atlanta";
+    $("#nav").innerHTML = `<a href="${vis(S.cases).length ? "#work" : "#process"}">Work</a>${S.research ? `<a class="opt" href="#research">Research</a>` : ""}<a class="opt" href="#experience">Experience</a><a class="opt" href="#about">About</a><a class="opt" href="#contact">Contact</a>${S.resumeFile ? `<a href="${e(S.resumeFile)}" download class="opt">Résumé</a>` : ""}<a class="btn" href="#contact" data-hire>Hire me</a>`;
+    if (moved) { main.focus({ preventScroll: true }); scrollTo({ top: 0, behavior: "instant" }); }
+  }
+  if (!c && h) document.getElementById(h)?.scrollIntoView();
+}
+addEventListener("hashchange", () => render());
+/* keyboard users: unstack the panels so focus is never hidden underneath one */
+document.addEventListener("focusin", ev => { const p = ev.target.closest(".panel"); if (p && ev.target.matches(":focus-visible")) { $("#work").classList.add("flat"); ev.target.scrollIntoView({ block: "nearest" }); } });
+document.addEventListener("click", ev => {
+  if (ev.target.closest("[data-hire]")) { ev.preventDefault(); const t = $("#msg textarea"); if (!t.value) { t.value = "hiring you for a role on my team"; t.oninput(); } $("#contact").scrollIntoView(); $("#n").focus({ preventScroll: true }); return; }
+  const a = ev.target.closest('a[href="#contact"]'); if (a && view !== "home") { ev.preventDefault(); $("#contact").scrollIntoView(); } });
+render();
+if (editing) {
+  const b = document.createElement("div"); b.className = "draftbar"; document.body.append(b);
+  const bar = () => { b.innerHTML = `<span>${draft ? "Draft view" : "What visitors see"}</span><button>${draft ? "Show live version" : "Show draft"}</button>`; $("button", b).onclick = () => { draft = !draft; render(true); bar(); }; }; bar();
+}
+if (S.cloudflareToken) { const s = document.createElement("script"); s.defer = true; s.src = "https://static.cloudflareinsights.com/beacon.min.js"; s.dataset.cfBeacon = JSON.stringify({ token: S.cloudflareToken }); document.body.append(s); }
+})();
+</script>
 </body>
 </html>
