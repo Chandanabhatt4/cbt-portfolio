@@ -89,10 +89,10 @@ window.SITE = {
     ]}
   ],
 
-  // ---------- EVENTS: upload photos to the images folder ----------
+  // ---------- EVENTS: upload photos next to this file ----------
   events: [
-    { photo: "images/id-lab.jpg", alt: "Chandana in a beige suit and volunteer badge in front of a DePaul University iD Lab backdrop", caption: "Volunteering at ODI ’24 with the DePaul iD Lab" },
-    { wide: true, photo: "images/snowflake.jpg", alt: "The audience facing a large Snowflake World Tour Chicago screen", caption: "Snowflake World Tour, Chicago" }
+    { photo: "id-lab.jpg", alt: "Chandana in a beige suit and volunteer badge in front of a DePaul University iD Lab backdrop", caption: "Volunteering at ODI ’24 with the DePaul iD Lab" },
+    { wide: true, photo: "snowflake.jpg", alt: "The audience facing a large Snowflake World Tour Chicago screen", caption: "Snowflake World Tour, Chicago" }
   ],
 
   // ---------- TESTIMONIALS: real quotes only, with permission ----------
@@ -102,7 +102,7 @@ window.SITE = {
   ],
 
   about: {
-    photo: "images/me.jpg",
+    photo: "me.jpg",
     heading: "A bit about me",
     paragraphs: [
       "I studied electronics engineering in Mysuru, started my career at Capgemini in Bengaluru, then moved to Chicago for a master’s in data science at DePaul. Now I’m settling into Atlanta.",
